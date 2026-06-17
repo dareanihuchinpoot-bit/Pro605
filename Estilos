@@ -1,0 +1,7 @@
+h1 {
+  font-family: Elephant;
+  color: #663366;
+}
+body {
+  background-color: #ffffcc;
+}
